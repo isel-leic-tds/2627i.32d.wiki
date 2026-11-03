@@ -8,3 +8,5 @@
 * 53660; 53922; 54013 - [repo](https://github.com/isel-leic-tds/2627leic32d-t1-group-9)   
 * 52007; 53770; 53822 - [repo](https://github.com/isel-leic-tds/2627leic32d-t1-group-1)    
 * 53651; 53784 - [repo](https://github.com/isel-leic-tds/2627leic32d-t1-group-12)
+* 53584; 53604; 53829 - [repo](https://github.com/isel-leic-tds/2627leic32d-t1-group-11)
+* 47154; 52759; 53774 - [repo](https://github.com/isel-leic-tds/2627leic32d-t1-group-6)
